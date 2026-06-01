@@ -1,0 +1,31 @@
+# === Python / Flask (Backend) ===
+Backend/venv/
+Backend/.venv/
+Backend/ENV/
+Backend/__pycache__/
+Backend/*.pyc
+Backend/*.pyo
+Backend/*.pyd
+Backend/.pytest_cache/
+Backend/.env
+
+# === React / Node (Frontend) ===
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.env
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# === Sistemas Operativos e IDEs ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
